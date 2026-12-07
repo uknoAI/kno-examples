@@ -3,7 +3,7 @@ verification: executed
 scenario: support-refunds
 stage: value
 requires-stages: [baseline]
-last-verified: 2026-12-06
+last-verified: 2026-12-07
 verified-against: kno v0.2.2
 ---
 
