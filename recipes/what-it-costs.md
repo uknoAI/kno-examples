@@ -3,7 +3,7 @@ verification: executed
 scenario: power-analysis
 stage: value
 requires-stages: []
-last-verified: 2026-12-23
+last-verified: 2026-12-24
 verified-against: kno v0.2.2
 credentials: [OPENAI_API_KEY]
 ---
